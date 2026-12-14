@@ -1,0 +1,11 @@
+# Plain static site (HTML + CSS + image) — no framework, package manager or build step.
+[build]
+  publish = "."
+  command = ""
+
+# The page is named "business card.html" rather than index.html, so send visitors
+# from the site root to it.
+[[redirects]]
+  from = "/"
+  to = "/business%20card.html"
+  status = 302
