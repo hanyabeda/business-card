@@ -1,0 +1,38 @@
+body{
+    background-color: white;
+    margin: 20px;
+    font-family: serif;
+
+}
+
+.profile-picture{
+    width: 150px;
+    border-radius: 60px ;
+    border: 5px solid #fefae0;
+    box-shadow: 5px 5px 5px #121212;
+}
+
+.main{
+    width: 400px;
+    margin-right: auto;
+    margin-left: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 15px solid #dda15e;
+    color:white;
+    background-color: #283618;
+    font-size: 18px;
+    box-shadow: 10px 10px 5px #bc6c25;
+   
+}
+
+.border-black{
+    border: 1px dotted black;
+}
+
+article{
+    text-align: center;
+    box-shadow: 10px 2px 2px #121212;
+    padding: 10px;
+}
